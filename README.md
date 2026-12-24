@@ -1,82 +1,52 @@
-Marketing Funnel & Conversion Performance Analysis – Task 3
-Overview
+# 📊 Marketing Funnel & Conversion Analysis
 
-This project analyzes a marketing funnel to understand how users move from initial contact to final conversion. The goal is to identify drop-off points, evaluate channel effectiveness, and provide data-driven recommendations to improve conversion rates.
+An analysis of a bank's direct marketing campaign to find where contacts drop off and which channels and months convert best. Completed as Task 3 of the Future Interns Data Science & Analytics program.
 
-This work was completed as Task 3 (2026) under the Future Interns – Data Science & Analytics Program.
+## 🎯 Objectives
+- Measure conversion at each funnel stage (Visitors → Leads → Customers)
+- Find where the biggest drop-off occurs
+- Compare performance by contact channel and month
+- Recommend ways to improve conversion
 
-Objective
+## 📂 Dataset
+Bank Marketing dataset (UCI Machine Learning Repository), 41,188 records. The target column `y` shows whether the client subscribed to a term deposit.
 
-Analyze the marketing funnel stages (Visitors → Leads → Customers)
+## 🔄 Funnel Definition
+| Stage | Definition | Count |
+|---|---|---|
+| Visitors | All contacted clients | 41,188 |
+| Leads | Call duration above 0 | 41,184 |
+| Customers | Subscribed (`y = yes`) | 4,640 |
 
-Measure conversion rates at each stage
+Note: almost every contact has a call duration above 0, so the meaningful drop-off is from Lead to Customer.
 
-Identify where maximum drop-offs occur
+## 📌 Key Metrics
+- Visitor → Lead: 99.99%
+- Lead → Customer: 11.3%
 
-Compare performance across marketing channels and time periods
+### Conversion by Channel
+| Channel | Contacts | Conversion |
+|---|---|---|
+| Cellular | 26,144 | 14.7% |
+| Telephone | 15,044 | 5.2% |
 
-Provide actionable recommendations to improve conversions
+### Conversion by Month
+- Highest: March (50.5%), December (48.9%), September (44.9%), October (43.9%)
+- Lowest: May (6.4%), despite having the most contacts (13,769)
 
-Dataset
+## 🚀 Recommendations
+- Focus on improving the Lead → Customer stage
+- Prefer cellular contact over telephone
+- Test moving some campaign effort from May to higher-converting months
+- Improve targeting to reduce low-interest contacts
 
-Bank Marketing Campaign Dataset (UCI Machine Learning Repository)
+The high-converting months had far fewer contacts, so test these changes on a small scale first.
 
-Real-world data from direct marketing campaigns of a banking institution
+## 🛠 Tools
+Python, Pandas, Matplotlib, Google Colab
 
-Target variable: y (whether the client subscribed to a term deposit)
-
-Dataset size: ~41,000 records
-
-Tools & Technologies
-
-Python
-
-Google Colab
-
-Pandas (data manipulation)
-
-Matplotlib (visualization)
-
-Funnel Definition
-
-Visitors: All contacted customers
-
-Leads: Customers with call duration > 0
-
-Customers: Customers who subscribed to the term deposit (y = 'yes')
-
-Key Analysis Performed
-
-Visitor → Lead conversion rate
-
-Lead → Customer conversion rate
-
-Funnel drop-off analysis
-
-Channel-wise conversion performance (contact)
-
-Time-based conversion trends (monthly)
-
-Key Insights
-
-The largest drop-off occurs between Leads and Customers
-
-Certain contact channels consistently outperform others in conversion
-
-Conversion rates show noticeable variation across months, indicating seasonality
-
-Improving lead nurturing has higher impact than increasing raw outreach volume
-
-Recommendations
-
-Focus optimization efforts on the Lead → Customer stage
-
-Reallocate resources toward high-performing contact channels
-
-Time campaigns during higher-converting months
-
-Improve targeting to reduce low-intent leads
-
-Outcome
-
-This project demonstrates how marketing funnel analysis can be used to translate raw campaign data into clear business insights and revenue-focused decisions.
+## 📁 Files
+- `Marketing_Funnel_FS_Task_3.ipynb`: analysis
+- `bank-additional-full.csv`: dataset
+- `report_task_3.docx`: report
+- `README.md`: documentation
