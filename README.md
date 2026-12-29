@@ -34,6 +34,14 @@ Note: almost every contact has a call duration above 0, so the meaningful drop-o
 - Highest: March (50.5%), December (48.9%), September (44.9%), October (43.9%)
 - Lowest: May (6.4%), despite having the most contacts (13,769)
 
+## 📊 Charts
+
+![Marketing funnel](screenshots/funnel.png)
+
+![Conversion rate by contact channel](screenshots/channel.png)
+
+![Conversion rate by month](screenshots/month.png)
+
 ## 🚀 Recommendations
 - Focus on improving the Lead → Customer stage
 - Prefer cellular contact over telephone
@@ -50,3 +58,6 @@ Python, Pandas, Matplotlib, Google Colab
 - `bank-additional-full.csv`: dataset
 - `report_task_3.docx`: report
 - `README.md`: documentation
+
+## 👤 Author
+Shamini S
